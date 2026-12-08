@@ -109,13 +109,14 @@ aq më e mirë është zgjidhja.
 | Kërkimi vazhdues 3 | 1.988363028 |
 | Kërkimi vazhdues 4 | 1.987598777 |
 | Kërkimi vazhdues 5 | 1.986932039 |
+| Kërkimi vazhdues 6 (avg pooling) | 1.986376286 |
 
 ### Rezultati më i mirë aktual
 
-- Fitness: **1.986932039**
+- Fitness: **1.986376286**
 - Skenarë të suksesshëm: **28/30**
 - Norma e suksesit: **93.33%**
-- Përmirësimi nga hapi 110: **8.78%**
+- Përmirësimi nga hapi 110: **8.81%**
 
 Optimizimi është realizuar në mënyrë iterative,
 duke ruajtur zgjidhjen më të mirë pas çdo përmirësimi.
@@ -142,7 +143,8 @@ më i dobët se kërkimi lokal.
 - `morphing-rovers-daa-final.ipynb` – Notebook i krahasimit të algoritmeve.
 - `morphing-rovers-daa-optimization.ipynb` – Notebook i optimizimit (hapat 143–162).
 - `kerkimi_vazhdues.py` – Skripta e kërkimit vazhdues.
-- `results/best_vazhdues.npy` – Zgjidhja më e mirë.
+- `Dokumentimi_Morphing_Rovers.docx` – Dokumentimi i projektit.
+- `best_vazhdues.npy` – Zgjidhja më e mirë.
 
 ## 8. Burimet
 
@@ -167,7 +169,7 @@ dhe përshtatjes së kontrolluesit neural mund të
 përmirësojë performancën e roverit në terrene
 të ndryshme.
 
-Fitness-i u ul nga 2.178 në 1.987. Përmirësimet
+Fitness-i u ul nga 2.178 në 1.986. Përmirësimet
 në fund ishin të vogla, sepse peizazhi i fitness-it
 është shumë kaotik dhe kërkimi lokal mbetet afër
 një optimumi lokal.
